@@ -1,0 +1,16 @@
+# Geo-Python Self-Study Exercises
+
+My solutions and progress log for the University of Helsinki's [Geo-Python}(https://readthedocs.io) course.
+I am working through these exercises independently to build a foundation in Python and geospatial data analysis.
+
+## Progress Log
+
+| Exercise | Focus Areas | Notes & Takeaways |
+| :--- | :--- | :--- |
+| [Exercise 1](./Exercise-1(1).ipynb) | Variables, basic math, data types (`int`, `str`, `float`), `print()` | Practiced storing values in variables and converting numbers with `str()` to combine them into readable sentences. |
+| Exercise 2 | Lists, indexing, data types | *Coming soon* |
+| Exercise 3 | `for` loops, conditional statements (`if`/`elif`/`else`) | *Coming soon* |
+| Exercise 4 | Functions, docstrings, scripts | *Coming soon* |
+| Exercise 5 | Data analysis with `pandas` | *Coming soon* |
+| Exercise 6 | Data processing & grouping with `pandas` | *Coming soon* |
+| Exercise 7 | Data visualization with `matplotlib` | *Coming soon* |
