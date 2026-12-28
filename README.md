@@ -9,7 +9,7 @@ I am working through these exercises independently to build a foundation in Pyth
 | :--- | :--- | :--- |
 | [Exercise 1](./Exercise-1(1).ipynb) | Variables, basic math, data types (`int`, `str`, `float`), `print()` | Practiced storing values in variables and converting numbers with `str()` to combine them into readable sentences. |
 | [Exercise 2](./Exercise-2.ipynb) | Lists, indexing, data types | Practiced storing values in lists and sorting them using `.sort()` and `.reverse()`. Also practiced accessing data within lists and presenting it in strings with string concatenation and indexing. |
-| [Exercise 3](Exercise3) | `for` loops, conditional statements (`if`/`elif`/`else`) | Practiced using for loops and conditional statements by sorting data given certain conditions |
+| [Exercise 3](./Exercise%203/) | `for` loops, conditional statements (`if`/`elif`/`else`) | Practiced using for loops and conditional statements by sorting data given certain conditions |
 | Exercise 4 | Functions, docstrings, scripts | *Coming soon* |
 | Exercise 5 | Data analysis with `pandas` | *Coming soon* |
 | Exercise 6 | Data processing & grouping with `pandas` | *Coming soon* |
