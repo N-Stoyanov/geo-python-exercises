@@ -1,6 +1,6 @@
 # Geo-Python Self-Study Exercises
 
-My solutions and progress log for the University of Helsinki's [Geo-Python}(https://geo-python-site.readthedocs.io/en/latest/)) course.
+My solutions and progress log for the University of Helsinki's [Geo-Python](https://geo-python-site.readthedocs.io/en/latest/)) course.
 I am working through these exercises independently to build a foundation in Python and geospatial data analysis.
 
 ## Progress Log
